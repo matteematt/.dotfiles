@@ -30,6 +30,10 @@ local options = {
 -- g:startup_section_len = 10     -- set the number of recent items to show on my custom startup screen
 -- g:markdown_fenced_languages = [--html","python","vim","scala"]
 -- g:netrw_fastbrowse = 0      -- keeping fastbrowse on sometimes makes the netrw buffers not close
+
+-- Nvim 0.13 replaced netrw with a read-only "dir" browser (filetype=directory).
+-- Disable it so netrw (and after/ftplugin/netrw.vim mappings) handle directories again.
+vim.g.loaded_nvim_dir_plugin = 1
 -- vim.cmd "set errorformat=%A%f:%l:%c:%m,%-G\\s%#,%-G%*\\d\ problem%.%#"
 
 for k, v in pairs(options) do
