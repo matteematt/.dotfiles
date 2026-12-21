@@ -1,0 +1,19 @@
+config/nvim/lua/user/options.lua
+  s_584a1ce0c67bc5::t_bb30dc66ddc23f 33-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fd1da7bf19a31b266cf466a4921c2efcff29a5f7",
+  "prompts": {},
+  "sessions": {
+    "s_584a1ce0c67bc5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6891dc12-8bcc-4037-b32d-e26219a8252d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Matt Walker <matt.walker@genesis.global>"
+    }
+  }
+}
